@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Order Website - FanzzHost Store</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <i class="fas fa-rocket"></i>
+                <span>FanzzHost</span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="buy.html" class="active">Page Buy</a></li>
+                <li><a href="about-store.html">About Store</a></li>
+                <li><a href="about-dev.html">About Dev</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Order Section -->
+    <section class="order-section">
+        <div class="order-container">
+            <div class="order-header">
+                <span class="section-tag">Pemesanan</span>
+                <h1 class="section-title">Order <span class="gradient-text">Website</span></h1>
+                <p class="section-desc">Isi format di bawah ini untuk memesan website impian Anda</p>
+            </div>
+
+            <div class="order-wrapper">
+                <!-- Form -->
+                <div class="order-form-wrapper">
+                    <div class="form-card">
+                        <div class="form-header">
+                            <i class="fas fa-clipboard-list"></i>
+                            <h3>Format Pemesanan</h3>
+                        </div>
+                        <form id="orderForm" class="order-form">
+                            <div class="form-group">
+                                <label for="nama">
+                                    <i class="fas fa-user"></i> Nama
+                                </label>
+                                <input type="text" id="nama" name="nama" placeholder="Masukkan nama lengkap Anda" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="telepon">
+                                    <i class="fas fa-phone"></i> Nomor Telepon
+                                </label>
+                                <input type="tel" id="telepon" name="telepon" placeholder="Contoh: 081234567890" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="email">
+                                    <i class="fas fa-envelope"></i> Email <span class="optional">(opsional)</span>
+                                </label>
+                                <input type="email" id="email" name="email" placeholder="email@example.com">
+                            </div>
+                            <div class="form-group">
+                                <label for="website">
+                                    <i class="fas fa-globe"></i> Jenis Website
+                                </label>
+                                <select id="website" name="website" required>
+                                    <option value="" disabled selected>Pilih jenis website</option>
+                                    <option value="Digital Store">Digital Store</option>
+                                    <option value="Birthday Card">Birthday Card</option>
+                                    <option value="Website Belajar">Website Belajar</option>
+                                    <option value="Landing Page">Landing Page</option>
+                                    <option value="Portal Download">Portal Download</option>
+                                    <option value="Custom Website">Custom Website (tulis di catatan)</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label for="catatan">
+                                    <i class="fas fa-sticky-note"></i> Catatan / Detail Website
+                                </label>
+                                <textarea id="catatan" name="catatan" rows="4" placeholder="Jelaskan detail website yang Anda inginkan (warna, fitur, tema, dll)"></textarea>
+                            </div>
+                            <button type="submit" class="confirm-btn">
+                                <i class="fas fa-check-circle"></i> Konfirmasi Pesanan
+                            </button>
+                        </form>
+                    </div>
+                </div>
+
+                <!-- Price List -->
+                <div class="price-list-wrapper">
+                    <div class="price-card">
+                        <div class="price-header">
+                            <i class="fas fa-tags"></i>
+                            <h3>Daftar Harga</h3>
+                        </div>
+                        <div class="price-items">
+                            <div class="price-item">
+                                <div class="price-info">
+                                    <i class="fas fa-store"></i>
+                                    <span>Digital Store</span>
+                                </div>
+                                <span class="price-tag">Rp 50.000</span>
+                            </div>
+                            <div class="price-item">
+                                <div class="price-info">
+                                    <i class="fas fa-birthday-cake"></i>
+                                    <span>Birthday Card</span>
+                                </div>
+                                <span class="price-tag">Rp 30.000</span>
+                            </div>
+                            <div class="price-item">
+                                <div class="price-info">
+                                    <i class="fas fa-graduation-cap"></i>
+                                    <span>Website Belajar</span>
+                                </div>
+                                <span class="price-tag">Rp 50.000</span>
+                            </div>
+                            <div class="price-item">
+                                <div class="price-info">
+                                    <i class="fas fa-rocket"></i>
+                                    <span>Landing Page</span>
+                                </div>
+                                <span class="price-tag">Rp 40.000</span>
+                            </div>
+                            <div class="price-item">
+                                <div class="price-info">
+                                    <i class="fas fa-download"></i>
+                                    <span>Portal Download</span>
+                                </div>
+                                <span class="price-tag">Rp 50.000</span>
+                            </div>
+                            <div class="price-item">
+                                <div class="price-info">
+                                    <i class="fas fa-cogs"></i>
+                                    <span>Custom Website</span>
+                                </div>
+                                <span class="price-tag">Custom</span>
+                            </div>
+                            <div class="price-item addon">
+                                <div class="price-info">
+                                    <i class="fab fa-android"></i>
+                                    <span>Convert to APK</span>
+                                </div>
+                                <span class="price-tag">+ Rp 2.000</span>
+                            </div>
+                        </div>
+                        <div class="price-note">
+                            <i class="fas fa-info-circle"></i>
+                            <p>Harga dapat berubah sesuai kompleksitas fitur yang diminta.</p>
+                        </div>
+                    </div>
+
+                    <div class="contact-card">
+                        <div class="contact-header">
+                            <i class="fab fa-whatsapp"></i>
+                            <h3>Hubungi Kami</h3>
+                        </div>
+                        <p>Ada pertanyaan? Langsung chat kami di WhatsApp!</p>
+                        <a href="https://wa.me/6283195439759" target="_blank" class="wa-btn">
+                            <i class="fab fa-whatsapp"></i> Chat WhatsApp
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-brand">
+                <div class="logo">
+                    <i class="fas fa-rocket"></i>
+                    <span>FanzzHost</span>
+                </div>
+                <p>Solusi digital terbaik untuk bisnis dan kebutuhan personal Anda.</p>
+                <div class="footer-socials">
+                    <a href="https://youtube.com/@FanzzTY" target="_blank"><i class="fab fa-youtube"></i></a>
+                    <a href="https://tiktok.com/@fanzzcreatornew" target="_blank"><i class="fab fa-tiktok"></i></a>
+                    <a href="https://instagram.com/fanzzhost.id" target="_blank"><i class="fab fa-instagram"></i></a>
+                    <a href="https://t.me/FanzzHost" target="_blank"><i class="fab fa-telegram"></i></a>
+                </div>
+            </div>
+            <div class="footer-links">
+                <h4>Navigasi</h4>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="buy.html">Page Buy</a></li>
+                    <li><a href="about-store.html">About Store</a></li>
+                    <li><a href="about-dev.html">About Dev</a></li>
+                </ul>
+            </div>
+            <div class="footer-links">
+                <h4>Layanan</h4>
+                <ul>
+                    <li><a href="buy.html">Digital Store</a></li>
+                    <li><a href="buy.html">Birthday Card</a></li>
+                    <li><a href="buy.html">Website Belajar</a></li>
+                    <li><a href="buy.html">Custom Website</a></li>
+                </ul>
+            </div>
+            <div class="footer-contact">
+                <h4>Kontak</h4>
+                <p><i class="fab fa-whatsapp"></i> 0831-9543-9759</p>
+                <p><i class="fab fa-telegram"></i> @FanzzHost</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p> FanzzHost Store. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
